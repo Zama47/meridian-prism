@@ -277,8 +277,8 @@ def update_files(m):
     pack_version=parse_tag(m['tag'])
     if old_m:
         old_version=parse_tag(old_m['tag'])
-        if pack_version<old_version or (pack_version==old_version and old_m!=m):
-            raise RuntimeError(f'Отказ от понижения или подмены уже установленной версии {old_m["tag"]}.')
+        if pack_version<old_version:
+            raise RuntimeError(f'Отказ от понижения уже установленной версии {old_m["tag"]}.')
     expected=dict(m['files'])
     previous={} if old_m is None else dict(old_m['files'])
     obsolete={k for k in previous if k not in expected}
