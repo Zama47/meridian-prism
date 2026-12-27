@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Meridian — сборка для Prism Launcher</title>
+<title>Meridian — сборка для Minecraft 1.21.1</title>
 <meta name="description" content="Скачайте Meridian для Minecraft 1.21.1. Магия, инженерия и совместные задания на русском языке.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#10171e;color:#fff4db;font:17px/1.55 system-ui,sans-serif}main,nav,footer{width:min(1120px,90%);margin:auto}nav,footer{display:flex;align-items:center;justify-content:space-between;padding:24px 0}a{color:inherit;text-underline-offset:5px}nav a{text-decoration:none}b,small{letter-spacing:.13em;text-transform:uppercase;font-size:13px;font-weight:750}b:before{content:'◈';color:#ffb36b;font-size:25px;vertical-align:middle;margin-right:10px}header{position:relative;isolation:isolate;padding:clamp(60px,8vw,115px) 5%;overflow:hidden;border-radius:12px;background:#232b43}canvas,header:after{position:absolute;inset:0;width:100%;height:100%;z-index:-1;image-rendering:pixelated}header:after{content:'';background:linear-gradient(90deg,#0b1421ef, #10182996 46%,transparent 80%)}h1{font-size:clamp(38px,8vw,106px);letter-spacing:-.055em;line-height:1;margin:18px 0}small,em{color:#ffbf81;font-style:normal}p{max-width:435px;color:#e1e6e9}header p{font-size:19px;margin-bottom:32px}.btn{display:inline-block;background:#ffbc74;color:#1c1c22;font-weight:750;padding:15px 24px;border-radius:6px;box-shadow:0 4px #b66437;text-decoration:none}.btn:hover{background:#ffcf97}aside{font-size:14px;margin-top:17px}h2{font-size:32px;margin:50px 0 20px}ol{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:0;list-style:none}li,footer{border-top:1px solid #35404b;padding-top:20px}li{color:#bcc8d2}strong{display:block;color:#fff4db;font-size:20px;margin:8px 0}footer{margin-top:42px;font-size:14px;color:#adbcc6;gap:14px;flex-wrap:wrap}@media(max-width:740px){ol{grid-template-columns:1fr}header:after{background:linear-gradient(0deg,#10171ef5,#10171e90 70%,transparent)}header{padding-top:155px;padding-bottom:32px}header p{font-size:16px}nav{font-size:14px}small{font-size:11px}}
@@ -10,16 +10,16 @@
 <small>Minecraft 1.21.1　/　NeoForge 21.1.268</small>
 <h1>MERIDIAN</h1>
 <p>Соберите первую мастерскую, освойте магию и создайте Корону Меридиана. Проходите задания в одиночку или вместе с друзьями.</p>
-<a class="btn" href="https://github.com/Zama47/meridian-prism/releases/download/v1.0.0/Meridian.exe">↓　Лаунчер Windows</a>
-<a style="display:inline-block;margin:15px" href="https://github.com/Zama47/meridian-prism/releases/latest/download/Meridian.mrpack">Скачать для Prism</a>
-<aside>v1.0.0 · 139 модов · Русский язык</aside></header>
+<a class="btn" href="https://github.com/Zama47/meridian-prism/releases/latest/download/Meridian.exe">↓　Лаунчер Windows</a>
+<a style="display:inline-block;margin:15px" href="https://github.com/Kwerd-u/meridian-modpack/releases/tag/v1.0.2-full">Полный комплект Kwerd-u</a>
+<aside>v1.0.2-full · 141 мод · Русский язык</aside></header>
 <h2 id="install">Лаунчер для Windows x64</h2>
-<p>Откройте Meridian.exe, введите локальный ник и нажмите «Играть». Загрузка сборки начнётся автоматически. При первом запуске нужен интернет.</p>
+<p>Откройте Meridian.exe, укажите локальный ник и нажмите «Играть». Лаунчер сам скачает полный комплект Meridian из публичного релиза Kwerd-u v1.0.2-full с проверкой SHA-512 — GitHub-токен не нужен. При обновлении сохраняются миры, настройки и пользовательские файлы. При первом запуске нужен интернет.</p>
 <p>По желанию выберите PNG 64 × 64. Лаунчер добавит <a href="https://modrinth.com/project/customskinloader">CustomSkinLoader</a> для отображения скина на вашем ПК. Локальный профиль не поддерживает Realms и серверы с обязательной проверкой аккаунта.</p>
-<h2>Установка через Prism</h2>
-<ol><li><em>01</em><strong>Установите Prism</strong>Скачайте <a href="https://prismlauncher.org/download/">Prism Launcher</a> и добавьте аккаунт Minecraft Java Edition. Для сборки нужна Java 21.</li>
-<li><em>02</em><strong>Импортируйте сборку</strong>Нажмите «Добавить экземпляр» → «Импорт» и выберите Meridian.mrpack без распаковки. Prism загрузит около 500 МБ модов и файлы игры.</li>
-<li><em>03</em><strong>Откройте книгу заданий</strong>Запустите Meridian и создайте мир. Нажмите O (Щ) и сделайте верстак. Для общего прогресса создайте команду в FTB Teams.</li></ol>
+<h2>Обновления сборки</h2>
+<ol><li><em>01</em><strong>Автообновление</strong>Лаунчер находит последний релиз Kwerd-u с тегом vX.Y.Z-full и обновляет только управляемые файлы сборки.</li>
+<li><em>02</em><strong>Сохранение данных</strong>options.txt, сохранения, посторонние файлы и изменённые вами файлы не перезаписываются.</li>
+<li><em>03</em><strong>Запуск</strong>При необходимости устанавливаются Java 21, Minecraft 1.21.1, библиотеки и NeoForge 21.1.268. Затем запускается игра.</li></ol>
 <p>Если названия остались на английском, выберите русский язык и включите Meridian-RU в разделе «Наборы ресурсов».</p>
 </main><footer><span>Автор сборки — <a href="https://github.com/Kwerd-u/meridian-modpack">Kwerd-u</a> · Неофициальный проект сообщества Minecraft</span><a href="https://github.com/Zama47/meridian-prism/releases">Все версии ↗</a></footer>
 <script src="sky.js"></script></html>

@@ -6,7 +6,7 @@ from PIL import Image,ImageTk
 
 ctypes.windll.user32.SetProcessDPIAware()
 win=tk.Tk()
-win.title('Meridian  •  1.0')
+win.title('Meridian  •  1.2')
 win.resizable(False,False)
 mutex=ctypes.windll.kernel32.CreateMutexW(None,False,'Local\\MeridianLauncher1')
 if ctypes.windll.kernel32.GetLastError()==183:
@@ -36,7 +36,7 @@ for offset,c in [(0,'#563c58'),(29,'#312b43'),(51,bg)]:
         banner.create_rectangle(x,y, x+6,150,fill=c,outline='')
 banner.create_text(32,51,text='MERIDIAN',anchor='w',font=('Segoe UI',30,'bold'),fill=fg)
 banner.create_text(35,94,text='Minecraft 1.21.1   /   NeoForge 21.1.268',anchor='w',font=('Segoe UI',11),fill=fg)
-panel=tk.Frame(win,bg=bg,width=620,height=265)
+panel=tk.Frame(win,bg=bg,width=620,height=252)
 panel.pack()
 def place(widget,x,y,w,h):
     widget.place(in_=panel,x=x,y=y,width=w,height=h)
@@ -82,8 +82,8 @@ e.say=events.put
 busy=False
 def work(name,memory):
     try:
-        java=e.engine()
         e.install(name,skin if skin.exists() else None)
+        java=e.engine()
         e.launch(java,name,memory)
         events.put(('Готово к запуску',False))
     except Exception as ex:
@@ -103,7 +103,7 @@ def start():
     memory=int(ram.get())
     prefs.write_text(json.dumps(dict(name=name,ram=memory)))
     lock(True)
-    status.config(text='Проверка файлов…')
+    status.config(text='Проверка сборки Meridian…')
     bar.start()
     threading.Thread(target=work,args=(name,memory),daemon=True).start()
 def poll():
@@ -118,7 +118,7 @@ def poll():
     win.after(150,poll)
 bar=ttk.Progressbar(win,mode='indeterminate',length=546)
 bar.pack()
-status=label('При первом запуске сборка установится автоматически',10,muted)
+status=label('Автообновление из полного комплекта Kwerd-u (v1.0.2-full)',10,muted)
 status.pack(pady=10)
 play=button('Играть',start)
 play.config(bg=gold,fg=bg,activebackground='#ffd49a',activeforeground=bg,font=('Segoe UI',15,'bold'))
@@ -128,6 +128,6 @@ poll()
 if '--check' in e.sys.argv:
     win.withdraw()
     win.update_idletasks()
-    assert play.winfo_reqwidth()>0 and e.ok(e.pack,'ae9707dc5f5a6090c85b7a9d4c75aeef6020c4da27cc26c55ac751a614109b1f')
+    assert play.winfo_reqwidth()>0 and callable(e.sync_pack) and callable(e.update_files) and callable(e.install)
     win.after(50,win.destroy)
 win.mainloop()
